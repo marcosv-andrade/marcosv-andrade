@@ -2,7 +2,7 @@
 
 # Marcos Vinícios Andrade
 
-**Estudante de Python · EFG Luiz Rassi**
+**Estudante de Programação de Computadores · EFG Luiz Rassi**
 
 Aparecida de Goiânia, GO
 
@@ -16,13 +16,17 @@ Aparecida de Goiânia, GO
 
 ## 👋 Sobre mim
 
-Estudo Python na **Escola do Futuro do Estado de Goiás (EFG) Luiz Rassi**. Uso o GitHub para guardar meus exercícios e acompanhar como minhas soluções evoluem com a prática.
+Estudo **Programação de Computadores** na **Escola do Futuro do Estado de Goiás (EFG) Luiz Rassi**. Uso o GitHub para guardar meus exercícios e acompanhar como minhas soluções evoluem com a prática.
 
 ## 🧩 O que estou praticando
 
-- **Python** · Variáveis, entrada e saída de dados e estruturas condicionais
+- **Python** · Laços de repetição, listas, tuplas e arrays
 - **Lógica de programação** · Algoritmos e resolução de problemas
 - **Git e GitHub** · Versionamento e organização dos meus estudos
+
+## 📚 No momento
+
+Resolvendo as listas de Python Nível Intermediário do curso.
 
 ---
 
