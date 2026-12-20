@@ -6,6 +6,6 @@ Concluí a **Qualificação Profissional em Programação de Computadores** na E
 
 Uso Linux no dia a dia e estudo tecnologia de forma prática, com laboratórios e projetos próprios. Meu interesse é seguir aprendendo na área, com foco em como os sistemas funcionam por dentro.
 
-**Uso:** Linux • Python • Git • Docker
+**Estudando:** Linux e open source
 
 `There is no place like 127.0.0.1` 🐧
